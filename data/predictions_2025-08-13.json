@@ -1,0 +1,4160 @@
+[
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "16:30:00",
+    "league": "Russia Cup",
+    "home": "Lokomotiv Moscow",
+    "away": "Baltika Kaliningrad",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "16:30:00",
+    "league": "Russia Cup",
+    "home": "PFC Sochi",
+    "away": "Krylia Sovetov",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "16:30:00",
+    "league": "Norway Cup",
+    "home": "Førde",
+    "away": "Hodd",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "16:30:00",
+    "league": "World Club Friendlies",
+    "home": "FUS Rabat",
+    "away": "CODM Meknes",
+    "book_odds": {
+      "1": 1.36,
+      "X": 3.9,
+      "2": 8.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "2.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "1.0",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.826,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 149.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "16:30:00",
+    "league": "Slovenia Cup",
+    "home": "NK Kocevje",
+    "away": "NK Dren Vrhnika",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "16:50:00",
+    "league": "Norway Cup",
+    "home": "IL Ulfstind",
+    "away": "Alta",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Estonia Cup",
+    "home": "Tartu JK Welco",
+    "away": "FC Helios Tartu",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Estonia Cup",
+    "home": "JK Saue",
+    "away": "FC Maksatransport",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Czechia Cup",
+    "home": "FK Horni Redice",
+    "away": "FC Sellier & Bellot Vlasim",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Romania Cup",
+    "home": "Cetatea Turnu Magurele",
+    "away": "CS Concordia Chiajna",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Strindheim",
+    "away": "Stjørdals/Blink",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Madla",
+    "away": "Sandnes Ulf",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Lysekloster",
+    "away": "Sandviken",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Vigor",
+    "away": "IK Start",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Djerv 1919",
+    "away": "Sotra",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Gneist",
+    "away": "Asane",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Trygg/Lade",
+    "away": "Ranheim",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Brumunddal",
+    "away": "Kongsvinger",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Norway Cup",
+    "home": "Pors Grenland",
+    "away": "Odd BK",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:00:00",
+    "league": "Czechia 5. Liga",
+    "home": "Doksy",
+    "away": "Sokol Nespeky",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:30:00",
+    "league": "Estonia Cup",
+    "home": "JK Tallinna Kalev II",
+    "away": "Laanemaa Haapsalu",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "17:30:00",
+    "league": "Switzerland Challenge League",
+    "home": "Aarau",
+    "away": "AC Bellinzona",
+    "book_odds": {
+      "1": 1.4,
+      "X": 5.0,
+      "2": 6.25
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.88,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.93
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.661,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 251.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "African Nations Championship",
+    "home": "Mauritania",
+    "away": "Burkina Faso",
+    "book_odds": {
+      "1": 3.4,
+      "X": 2.9,
+      "2": 2.05
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.02,
+        "Line": "2.0",
+        "Under_odds": 1.77
+      },
+      "FHG_line": {
+        "Over_odds": 1.88,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.93
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.296,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 159.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Austria Landesliga",
+    "home": "Austria Klagenfurt II",
+    "away": "ASKO Kottmannsdorf",
+    "book_odds": {
+      "1": 1.67,
+      "X": 5.0,
+      "2": 3.3
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.5",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.566,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 113.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Germany Regionalliga North East",
+    "home": "Chemnitzer",
+    "away": "BSG Chemie Leipzig",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Club Friendly List",
+    "home": "SV Empor Berlin",
+    "away": "Babelsberg 03",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Germany Oberliga Bremen",
+    "home": "KSV Vatan Sport Bremen",
+    "away": "ESC Geestemünde",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Sweden 2.div Norrland",
+    "home": "Gottne IF",
+    "away": "Kubikenborgs IF",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Sweden 2.div Norrland",
+    "home": "Umeå FC Academy",
+    "away": "Skellefteå FF",
+    "book_odds": {
+      "1": 3.4,
+      "X": 4.1,
+      "2": 1.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "3.0,3.5",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 1.77,
+        "Line": "1.0,1.5",
+        "Under_odds": 2.02
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.514,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 138.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Sweden 2.div Norrland",
+    "home": "IFK Luleå",
+    "away": "Piteå IF",
+    "book_odds": {
+      "1": 3.9,
+      "X": 3.6,
+      "2": 1.73
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.236,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 127.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Europe Friendlies",
+    "home": "Villarreal B",
+    "away": "Gimnastic",
+    "book_odds": {
+      "1": 2.25,
+      "X": 3.4,
+      "2": 2.7
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "2.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.77,
+        "Line": "1.0",
+        "Under_odds": 2.02
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.368,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 136.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Europe Friendlies",
+    "home": "Real Madrid B",
+    "away": "Valencia B",
+    "book_odds": {
+      "1": 1.75,
+      "X": 3.75,
+      "2": 3.6
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.88,
+        "Line": "3.0",
+        "Under_odds": 1.93
+      },
+      "FHG_line": {
+        "Over_odds": 1.93,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.88
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.654,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 162.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Club Friendly List",
+    "home": "VfB Hilden",
+    "away": "Fortuna Dusseldorf",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Europe Friendlies",
+    "home": "Linares Deportivo",
+    "away": "Recreativo Granada",
+    "book_odds": {
+      "1": 1.61,
+      "X": 4.0,
+      "2": 4.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "3.0,3.5",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.8,
+        "Line": "1.0,1.5",
+        "Under_odds": 2.0
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.668,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 193.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Argentina Nacional Reserve League",
+    "home": "Almagro Reserves",
+    "away": "CA San Miguel Reserves",
+    "book_odds": {
+      "1": 3.5,
+      "X": 3.5,
+      "2": 1.85
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "2.5",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "1.0",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.5,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 134.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Finland Kakkonen Women",
+    "home": "IF Gnistan Women",
+    "away": "HPS II Women",
+    "book_odds": {
+      "1": 1.08,
+      "X": 8.0,
+      "2": 21.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.88,
+        "Line": "5.0,5.5",
+        "Under_odds": 1.93
+      },
+      "FHG_line": {
+        "Over_odds": 1.9,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.9
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.923,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 259.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:00:00",
+    "league": "Women’s Friendly",
+    "home": "EDF Logrono Women",
+    "away": "Seccio Esportiva AEM Women",
+    "book_odds": {
+      "1": 1.61,
+      "X": 4.2,
+      "2": 3.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.546,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 163.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "Austria Landesliga",
+    "home": "TUS Bad Waltersdorf",
+    "away": "FC Gamlitz",
+    "book_odds": {
+      "1": 2.0,
+      "X": 4.1,
+      "2": 2.7
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0,3.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "1.0,1.5",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.504,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 119.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "Europe Friendlies",
+    "home": "Tienen",
+    "away": "KSK Heist",
+    "book_odds": {
+      "1": 1.7,
+      "X": 4.5,
+      "2": 3.4
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.5,3.0",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.658,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 149.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "South Africa Premier",
+    "home": "Sekhukhune United FC",
+    "away": "TS Galaxy",
+    "book_odds": {
+      "1": 2.45,
+      "X": 2.62,
+      "2": 3.25
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.502,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 203.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "South Africa Premier",
+    "home": "Kaizer Chiefs",
+    "away": "Polokwane City",
+    "book_odds": {
+      "1": 1.75,
+      "X": 3.2,
+      "2": 5.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.02,
+        "Line": "2.0",
+        "Under_odds": 1.77
+      },
+      "FHG_line": {
+        "Over_odds": 1.88,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.93
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.535,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 127.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "South Africa Premier",
+    "home": "Golden Arrows",
+    "away": "Richards Bay FC",
+    "book_odds": {
+      "1": 2.55,
+      "X": 2.6,
+      "2": 3.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.575,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 134.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "South Africa Premier",
+    "home": "Durban City",
+    "away": "Chippa United",
+    "book_odds": {
+      "1": 2.35,
+      "X": 2.8,
+      "2": 3.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.88,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.93
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.579,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 121.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:30:00",
+    "league": "Europe Friendlies",
+    "home": "UCAM Murcia CF",
+    "away": "CF Intercity",
+    "book_odds": {
+      "1": 2.05,
+      "X": 3.3,
+      "2": 3.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.0",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.581,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 203.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Russia Cup",
+    "home": "Dinamo Moscow",
+    "away": "Krasnodar",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Brazil Copa Rio",
+    "home": "Boavista RJ",
+    "away": "Cabofriense",
+    "book_odds": {
+      "1": 1.95,
+      "X": 3.1,
+      "2": 3.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.0",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "0.5,1.0",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.506,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 164.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Brazil Copa Rio",
+    "home": "Marica RJ",
+    "away": "Petropolis",
+    "book_odds": {
+      "1": 1.48,
+      "X": 4.33,
+      "2": 4.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.0",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.683,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 189.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Brazil Copa Rio",
+    "home": "Audax Rio",
+    "away": "America RJ",
+    "book_odds": {
+      "1": 3.4,
+      "X": 2.8,
+      "2": 2.15
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.0",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.395,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 129.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Brazil Copa Rio",
+    "home": "Madureira RJ",
+    "away": "Duque de Caxias FC",
+    "book_odds": {
+      "1": 1.83,
+      "X": 3.5,
+      "2": 3.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 2.08,
+        "Line": "1.0",
+        "Under_odds": 1.73
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.612,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 147.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Brazil U20 League",
+    "home": "Artsul U20",
+    "away": "Serrano U20",
+    "book_odds": {
+      "1": 2.15,
+      "X": 3.5,
+      "2": 2.8
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.08,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.73
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.437,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 135.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "18:45:00",
+    "league": "Brazil Copa Rio",
+    "home": "Nova Iguacu",
+    "away": "Olaria AC",
+    "book_odds": {
+      "1": 1.7,
+      "X": 3.4,
+      "2": 4.2
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 2.08,
+        "Line": "1.0",
+        "Under_odds": 1.73
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.705,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 139.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland 1 Deild",
+    "home": "Leiknir Reykjavik",
+    "away": "Fylkir Reykjavik",
+    "book_odds": {
+      "1": 2.4,
+      "X": 3.8,
+      "2": 2.3
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.405,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 121.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland 1 Deild",
+    "home": "UMF Selfoss",
+    "away": "HK Kopavogur",
+    "book_odds": {
+      "1": 3.8,
+      "X": 4.0,
+      "2": 1.67
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.9,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.9
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland 1 Deild",
+    "home": "Keflavik",
+    "away": "Grindavik",
+    "book_odds": {
+      "1": 1.36,
+      "X": 5.25,
+      "2": 5.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "3.5,4.0",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "1.5",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.674,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 267.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland 1 Deild",
+    "home": "Volsungur",
+    "away": "Thor Akureyri",
+    "book_odds": {
+      "1": 2.9,
+      "X": 4.0,
+      "2": 1.9
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "3.5",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "1.5",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland 2 Deild",
+    "home": "Aegir Thorlakshofn",
+    "away": "Throttur Vogar",
+    "book_odds": {
+      "1": 1.55,
+      "X": 4.5,
+      "2": 4.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "3.5",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.5",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.635,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 222.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland 2 Deild",
+    "home": "Vidir Gardur",
+    "away": "Kari",
+    "book_odds": {
+      "1": 1.9,
+      "X": 3.9,
+      "2": 3.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0,3.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "1.0,1.5",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.541,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 133.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Argentina Liga Profesional Reserves",
+    "home": "Defensa y Justicia Reserves",
+    "away": "Newell's Reserves",
+    "book_odds": {
+      "1": 2.35,
+      "X": 3.4,
+      "2": 2.6
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.5",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.0",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.39,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 123.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Brazil Copa Nordeste U20",
+    "home": "Bahia U20",
+    "away": "Retro FC Brasil U20",
+    "book_odds": {
+      "1": 1.4,
+      "X": 4.33,
+      "2": 6.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.0",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.727,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 172.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Brazil Copa Nordeste U20",
+    "home": "IAPE U20",
+    "away": "Sport Lucena U20",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Brazil Copa Nordeste U20",
+    "home": "Quinho FC U20",
+    "away": "Falcon FC U20",
+    "book_odds": {
+      "1": 3.6,
+      "X": 3.4,
+      "2": 1.83
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "3.0",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.39,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 105.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Brazil Gaucho Women",
+    "home": "EC Juventude Women",
+    "away": "Gremio RS Women",
+    "book_odds": {
+      "1": 3.5,
+      "X": 3.5,
+      "2": 1.8
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "2.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 1.9,
+        "Line": "1.0",
+        "Under_odds": 1.9
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Brazil Matches",
+    "home": "Zumbi EC",
+    "away": "Cruzeiro Arapiraca U23",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Europe Friendlies",
+    "home": "Trival Valderas",
+    "away": "Navalcarnero",
+    "book_odds": {
+      "1": 6.0,
+      "X": 3.8,
+      "2": 1.45
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.0,2.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "1.0",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.247,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 170.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Argentina Liga Profesional Reserves",
+    "home": "Union Santa Fe Reserves",
+    "away": "Colon Reserves",
+    "book_odds": {
+      "1": 2.45,
+      "X": 2.9,
+      "2": 2.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.77,
+        "Line": "2.0",
+        "Under_odds": 2.02
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "0.5,1.0",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.496,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 135.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "England National League Cup",
+    "home": "Forest Green",
+    "away": "West Brom U21",
+    "book_odds": {
+      "1": 1.85,
+      "X": 4.0,
+      "2": 3.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.5",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.602,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 181.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "England National League Cup",
+    "home": "Truro City",
+    "away": "Southampton U21",
+    "book_odds": {
+      "1": 2.62,
+      "X": 3.75,
+      "2": 2.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "3.0,3.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.5",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.546,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 152.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Argentina Liga Profesional Reserves",
+    "home": "Platense Reserves",
+    "away": "San Lorenzo Reserves",
+    "book_odds": {
+      "1": 3.0,
+      "X": 3.1,
+      "2": 2.2
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "2.0",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 1.82,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.98
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.29,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 183.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Argentina Liga Profesional Reserves",
+    "home": "Gimnasia LP Reserves",
+    "away": "Lanus Reserves",
+    "book_odds": {
+      "1": 3.0,
+      "X": 3.5,
+      "2": 2.05
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 2.08,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.73
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.566,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 122.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Campeonato Alagoano B",
+    "home": "Zumbi EC",
+    "away": "Cruzeiro Arapiraca",
+    "book_odds": {
+      "1": 2.55,
+      "X": 3.1,
+      "2": 2.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.1,
+        "Line": "1.0",
+        "Under_odds": 1.7
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.564,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 140.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Iceland Premier League Women",
+    "home": "Valur Reykjavik Women",
+    "away": "Stjarnan Women",
+    "book_odds": {
+      "1": 1.73,
+      "X": 3.7,
+      "2": 3.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.669,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 130.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Europe Friendlies",
+    "home": "Teruel",
+    "away": "Castellon B",
+    "book_odds": {
+      "1": 1.65,
+      "X": 3.8,
+      "2": 4.2
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "2.5",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 1.77,
+        "Line": "1.0",
+        "Under_odds": 2.02
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.637,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 171.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Guatemala Segunda Division",
+    "home": "Deportivo Ayutla",
+    "away": "Deportivo Colomba",
+    "book_odds": {
+      "1": 2.45,
+      "X": 3.2,
+      "2": 2.55
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "3.0",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.575,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 127.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Europe Friendlies",
+    "home": "Real Aviles CF",
+    "away": "Unionistas de Salamanca CF",
+    "book_odds": {
+      "1": 2.1,
+      "X": 3.7,
+      "2": 2.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "1.0",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.502,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 203.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:00:00",
+    "league": "Europe Friendlies",
+    "home": "Ponferradina",
+    "away": "Lugo",
+    "book_odds": {
+      "1": 1.8,
+      "X": 3.3,
+      "2": 3.9
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.0,2.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "1.0",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:15:00",
+    "league": "Norway Interkretsserie U19",
+    "home": "Grorud U19",
+    "away": "Lørenskog U19",
+    "book_odds": {
+      "1": 1.57,
+      "X": 5.0,
+      "2": 3.6
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "5.0",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.77,
+        "Line": "2.0",
+        "Under_odds": 2.02
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.812,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 176.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:30:00",
+    "league": "Iceland 1 Deild",
+    "home": "Fjolnir",
+    "away": "Njardvik",
+    "book_odds": {
+      "1": 4.33,
+      "X": 4.75,
+      "2": 1.48
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:30:00",
+    "league": "Europe Friendlies",
+    "home": "CF Talavera",
+    "away": "Alcorcon",
+    "book_odds": {
+      "1": 3.1,
+      "X": 3.4,
+      "2": 2.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "1.0",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:30:00",
+    "league": "England National League Cup",
+    "home": "Gateshead",
+    "away": "Newcastle U21",
+    "book_odds": {
+      "1": 1.8,
+      "X": 4.0,
+      "2": 3.25
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "3.5,4.0",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "1.5",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.484,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 157.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:30:00",
+    "league": "Brazil Campeonato U20 Women",
+    "home": "Botafogo Women U20",
+    "away": "Internacional Women U20",
+    "book_odds": {
+      "1": 2.8,
+      "X": 3.5,
+      "2": 2.15
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.0,3.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 1.82,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.98
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.58,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 131.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:30:00",
+    "league": "Women’s Friendly",
+    "home": "Espanyol Women",
+    "away": "Levante Las Planas Women",
+    "book_odds": {
+      "1": 2.5,
+      "X": 3.2,
+      "2": 2.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 2.08,
+        "Line": "1.0",
+        "Under_odds": 1.73
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England EFL Cup",
+    "home": "Cheltenham",
+    "away": "Exeter",
+    "book_odds": {
+      "1": 3.5,
+      "X": 3.6,
+      "2": 2.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 2.1,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.7
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England EFL Cup",
+    "home": "Huddersfield",
+    "away": "Leicester",
+    "book_odds": {
+      "1": 5.25,
+      "X": 4.2,
+      "2": 1.55
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "3.0",
+        "Under_odds": 1.93
+      },
+      "FHG_line": {
+        "Over_odds": 1.93,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.88
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England EFL Cup",
+    "home": "Bolton",
+    "away": "Sheff Wed",
+    "book_odds": {
+      "1": 1.25,
+      "X": 6.0,
+      "2": 9.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0,3.5",
+        "Under_odds": 2.02
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.84,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 125.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England EFL Cup",
+    "home": "Barnsley",
+    "away": "Fleetwood Town",
+    "book_odds": {
+      "1": 1.7,
+      "X": 3.9,
+      "2": 4.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.08,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.73
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.599,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 182.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "Scotland League Challenge Cup",
+    "home": "FC Edinburgh",
+    "away": "Kilmarnock B",
+    "book_odds": {
+      "1": 2.2,
+      "X": 3.6,
+      "2": 2.7
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "3.0",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 1.9,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.9
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.515,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 132.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England National League Cup",
+    "home": "Tamworth",
+    "away": "Man Utd U21",
+    "book_odds": {
+      "1": 2.8,
+      "X": 3.7,
+      "2": 2.05
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "3.0,3.5",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 1.75,
+        "Line": "1.0,1.5",
+        "Under_odds": 2.05
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.543,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 94.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England Southern League Div One",
+    "home": "Enfield Town",
+    "away": "Hertford Town",
+    "book_odds": {
+      "1": 2.25,
+      "X": 3.5,
+      "2": 2.62
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "3.0",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.553,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 228.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England Northern League Division One",
+    "home": "Darlaston Town 1874",
+    "away": "Stafford Rangers",
+    "book_odds": {
+      "1": 2.45,
+      "X": 3.4,
+      "2": 2.45
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.7,
+        "Line": "1.0",
+        "Under_odds": 2.1
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "19:45:00",
+    "league": "England Isthmian Division One North",
+    "home": "Gorleston",
+    "away": "Mildenhall Town",
+    "book_odds": {
+      "1": 1.9,
+      "X": 3.9,
+      "2": 3.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 2.1,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.7
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.657,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 134.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Brazil Paulista Women",
+    "home": "Bragantino Women",
+    "away": "Taubate Women",
+    "book_odds": {
+      "1": 1.28,
+      "X": 5.25,
+      "2": 7.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.5,3.0",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.773,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 150.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "UEFA Super Cup",
+    "home": "PSG",
+    "away": "Tottenham",
+    "book_odds": {
+      "1": 1.4,
+      "X": 5.0,
+      "2": 6.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "3.0",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.674,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 267.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Bolivia Copa Division Profesional",
+    "home": "Always Ready",
+    "away": "Real Tomayapo",
+    "book_odds": {
+      "1": 1.2,
+      "X": 6.5,
+      "2": 12.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "3.5",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "1.5",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.946,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 222.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Scotland Highland League",
+    "home": "Banks O'Dee",
+    "away": "Brechin",
+    "book_odds": {
+      "1": 3.4,
+      "X": 4.33,
+      "2": 1.7
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.0",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.441,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 152.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Scotland Highland League",
+    "home": "Buckie Thistle",
+    "away": "Strathspey Thistle",
+    "book_odds": {
+      "1": 1.2,
+      "X": 7.0,
+      "2": 8.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "4.0",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.817,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 120.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Scotland Highland League",
+    "home": "Clachnacuddin",
+    "away": "Lossiemouth",
+    "book_odds": {
+      "1": 1.27,
+      "X": 6.25,
+      "2": 6.25
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.858,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 120.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Scotland Highland League",
+    "home": "Deveronvale",
+    "away": "Keith",
+    "book_odds": {
+      "1": 1.55,
+      "X": 4.5,
+      "2": 4.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.9,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.9
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.75,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 140.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:00:00",
+    "league": "Scotland Highland League",
+    "home": "Inverurie Loco Works",
+    "away": "Forres Mechanics",
+    "book_odds": {
+      "1": 2.1,
+      "X": 3.75,
+      "2": 2.7
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.88,
+        "Line": "3.0",
+        "Under_odds": 1.93
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.592,
+      "ft_homewin_model": "HM_Result_LR_Seed_5",
+      "ft_homewin_sample": 201.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:15:00",
+    "league": "Iceland 1 Deild",
+    "home": "Throttur Reykjavik",
+    "away": "IR Reykjavik",
+    "book_odds": {
+      "1": 2.4,
+      "X": 3.6,
+      "2": 2.4
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "3.0",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.36,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 178.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:15:00",
+    "league": "Iceland 2 Deild",
+    "home": "KFG Gardabaer",
+    "away": "Grotta Seltjarnarnes",
+    "book_odds": {
+      "1": 3.8,
+      "X": 4.2,
+      "2": 1.61
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.98,
+        "Line": "3.5",
+        "Under_odds": 1.82
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.5",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "20:15:02",
+    "league": "Northern Ireland Championship Women",
+    "home": "Bangor Women",
+    "away": "Ballymena Utd Women",
+    "book_odds": {
+      "1": 2.62,
+      "X": 3.8,
+      "2": 2.2
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "3.0,3.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.5",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "21:00:00",
+    "league": "Ecuador Cup",
+    "home": "San Antonio FC Cotacachi",
+    "away": "Manta FC",
+    "book_odds": {
+      "1": 1.95,
+      "X": 3.0,
+      "2": 3.6
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.0",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.487,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 115.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "21:00:00",
+    "league": "Chile Primera Division Women",
+    "home": "Deportes Recoleta Women",
+    "away": "Universidad de Chile Women",
+    "book_odds": {
+      "1": 41.0,
+      "X": 15.0,
+      "2": 1.03
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "4.0,4.5",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.82,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.98
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "21:00:00",
+    "league": "Ecuador LigaPro Serie B",
+    "home": "Club Atletico Vinotinto",
+    "away": "Cumbaya",
+    "book_odds": {
+      "1": 1.8,
+      "X": 3.5,
+      "2": 4.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.0",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.651,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 192.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "21:00:00",
+    "league": "Dominican Republic Liga",
+    "home": "Atletico Pantoja",
+    "away": "Atletico San Cristobal",
+    "book_odds": {
+      "1": 1.04,
+      "X": 11.0,
+      "2": 23.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "4.0,4.5",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 1.8,
+        "Line": "1.5,2.0",
+        "Under_odds": 2.0
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.933,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 254.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "21:00:00",
+    "league": "Dominican Republic Liga",
+    "home": "Salcedo FC",
+    "away": "Atlantico FC",
+    "book_odds": {
+      "1": 1.65,
+      "X": 3.9,
+      "2": 4.1
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.85,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.95
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "1.0",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.67,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 206.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "22:00:00",
+    "league": "Colombia Primera B",
+    "home": "Cucuta Deportivo",
+    "away": "Deportes Quindio",
+    "book_odds": {
+      "1": 1.57,
+      "X": 3.7,
+      "2": 5.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 1.7,
+        "Line": "0.5,1.0",
+        "Under_odds": 2.1
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.589,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 151.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "22:00:00",
+    "league": "Argentina Liga Profesional Reserves",
+    "home": "River Plate Reserves",
+    "away": "Godoy Cruz Reserves",
+    "book_odds": {
+      "1": 1.5,
+      "X": 3.6,
+      "2": 6.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.8,
+        "Line": "2.0,2.5",
+        "Under_odds": 2.0
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.0",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.732,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 138.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "22:00:00",
+    "league": "Brazil Campeonato U20 Women",
+    "home": "Corinthians Women U20",
+    "away": "Flamengo RJ Women U20",
+    "book_odds": {
+      "1": 3.1,
+      "X": 3.6,
+      "2": 1.95
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "3.0",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 2.0,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.8
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.398,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 123.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "22:00:00",
+    "league": "El Salvador Liga Feminina",
+    "home": "Alianza FC San Salvador Women",
+    "away": "CD Cacahuatique Women",
+    "book_odds": {
+      "1": 1.01,
+      "X": 29.0,
+      "2": 67.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "7.0",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "3.0",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "22:00:00",
+    "league": "Guatemala Segunda Division",
+    "home": "Deportivo Palencia FC",
+    "away": "Deportivo Catocha",
+    "book_odds": {
+      "1": 1.25,
+      "X": 5.75,
+      "2": 7.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.77,
+        "Line": "3.0",
+        "Under_odds": 2.02
+      },
+      "FHG_line": {
+        "Over_odds": 1.85,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.95
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.673,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 98.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Copa Libertadores",
+    "home": "Cerro Porteno",
+    "away": "Estudiantes LP",
+    "book_odds": {
+      "1": 2.75,
+      "X": 2.88,
+      "2": 3.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.77,
+        "Line": "1.5,2.0",
+        "Under_odds": 2.02
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.469,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 128.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Bolivia Primera Division",
+    "home": "Club Aurora",
+    "away": "Blooming",
+    "book_odds": {
+      "1": 1.91,
+      "X": 3.4,
+      "2": 3.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 1.73,
+        "Line": "1.0",
+        "Under_odds": 2.08
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.696,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 135.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Copa Sudamericana",
+    "home": "Bolivar",
+    "away": "Cienciano",
+    "book_odds": {
+      "1": 1.45,
+      "X": 4.75,
+      "2": 6.5
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "3.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.88,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.93
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.634,
+      "ft_homewin_model": "HM_Result_RF_Seed_5",
+      "ft_homewin_sample": 134.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Brazil Copa Sergipe",
+    "home": "CS Sergipe",
+    "away": "America FC Propria",
+    "book_odds": {
+      "1": 1.42,
+      "X": 4.1,
+      "2": 6.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "2.5,3.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.667,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 138.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Brazil Campeonato Carioca A2",
+    "home": "Bangu",
+    "away": "Sao Goncalo",
+    "book_odds": {
+      "1": 2.45,
+      "X": 2.55,
+      "2": 3.2
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.93,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.88
+      },
+      "FHG_line": {
+        "Over_odds": 2.02,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.77
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.466,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 133.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Argentina Liga Profesional Reserves",
+    "home": "Central Cordoba SdE Reserves",
+    "away": "Barracas Central Reserves",
+    "book_odds": {
+      "1": 2.9,
+      "X": 3.0,
+      "2": 2.25
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "2.0",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 1.82,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.98
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.454,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 141.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Brazil Copa Sergipe",
+    "home": "Lagarto",
+    "away": "Falcon",
+    "book_odds": {
+      "1": 2.1,
+      "X": 3.5,
+      "2": 2.8
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.88,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.93
+      },
+      "FHG_line": {
+        "Over_odds": 2.05,
+        "Line": "1.0",
+        "Under_odds": 1.75
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.478,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 136.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Brazil Copa Sergipe",
+    "home": "Itabaiana",
+    "away": "Dorense",
+    "book_odds": {
+      "1": 1.33,
+      "X": 5.0,
+      "2": 6.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.5",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 1.95,
+        "Line": "1.0",
+        "Under_odds": 1.85
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.713,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 122.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:00:00",
+    "league": "Colombia Liga Femenina",
+    "home": "Independiente Santa Fe Women",
+    "away": "America de Cali Women",
+    "book_odds": {
+      "1": 2.3,
+      "X": 3.4,
+      "2": 2.6
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.95,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.85
+      },
+      "FHG_line": {
+        "Over_odds": 2.1,
+        "Line": "1.0",
+        "Under_odds": 1.7
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.559,
+      "ft_homewin_model": "HM_Result_ET_Seed_2022",
+      "ft_homewin_sample": 161.0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "kickoff_local": "23:30:00",
+    "league": "Argentina Cup",
+    "home": "Atlético Tucumán",
+    "away": "Newell's",
+    "book_odds": {
+      "1": 2.9,
+      "X": 2.75,
+      "2": 2.75
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "1.5,2.0",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.98,
+        "Line": "0.5,1.0",
+        "Under_odds": 1.82
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.492,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 126.0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "kickoff_local": "00:00:00",
+    "league": "Mexico Liga MX Femenil",
+    "home": "Leon Women",
+    "away": "Juarez FC Women",
+    "book_odds": {
+      "1": 3.0,
+      "X": 3.1,
+      "2": 2.35
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "2.5",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 1.82,
+        "Line": "1.0",
+        "Under_odds": 1.98
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.36,
+      "ft_homewin_model": "HM_Result_XGBOOST_Seed_5",
+      "ft_homewin_sample": 136.0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "kickoff_local": "00:00:00",
+    "league": "Canada Championships",
+    "home": "Forge FC",
+    "away": "Vancouver Whitecaps",
+    "book_odds": {
+      "1": 3.6,
+      "X": 3.4,
+      "2": 1.83
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.82,
+        "Line": "2.5",
+        "Under_odds": 1.98
+      },
+      "FHG_line": {
+        "Over_odds": 1.77,
+        "Line": "1.0",
+        "Under_odds": 2.02
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.357,
+      "ft_homewin_model": "HM_Result_MLP_Seed_2022",
+      "ft_homewin_sample": 126.0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "kickoff_local": "00:00:00",
+    "league": "Brazil Copa Rio",
+    "home": "Portuguesa RJ",
+    "away": "Resende RJ",
+    "book_odds": {
+      "1": 1.73,
+      "X": 3.5,
+      "2": 3.9
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 2.0,
+        "Line": "2.0,2.5",
+        "Under_odds": 1.8
+      },
+      "FHG_line": {
+        "Over_odds": 1.7,
+        "Line": "0.5,1.0",
+        "Under_odds": 2.1
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.615,
+      "ft_homewin_model": "HM_Result_RF_Seed_2022",
+      "ft_homewin_sample": 130.0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "kickoff_local": "00:00:00",
+    "league": "USA USL League One",
+    "home": "One Knoxville SC",
+    "away": "Richmond Kickers",
+    "book_odds": {
+      "1": NaN,
+      "X": NaN,
+      "2": NaN
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      },
+      "FHG_line": {
+        "Over_odds": NaN,
+        "Line": NaN,
+        "Under_odds": NaN
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": NaN,
+      "ft_homewin_model": NaN,
+      "ft_homewin_sample": NaN
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "kickoff_local": "00:30:00",
+    "league": "USA US Open Cup",
+    "home": "Philadelphia Union",
+    "away": "New York Red Bulls",
+    "book_odds": {
+      "1": 1.42,
+      "X": 4.33,
+      "2": 6.0
+    },
+    "markets": {
+      "BTTS": {
+        "Yes_odds": null,
+        "No_odds": null
+      },
+      "Ov25_guess": {
+        "Over_odds": 1.9,
+        "Line": "3.0",
+        "Under_odds": 1.9
+      },
+      "FHG_line": {
+        "Over_odds": 1.93,
+        "Line": "1.0,1.5",
+        "Under_odds": 1.88
+      }
+    },
+    "model_meta": {
+      "ft_homewin_confidence": 0.663,
+      "ft_homewin_model": "HM_Result_LGBM_Seed_2022",
+      "ft_homewin_sample": 196.0
+    }
+  }
+]
